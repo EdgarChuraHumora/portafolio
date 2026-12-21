@@ -3,7 +3,6 @@ import {Col, Container, Row} from "react-bootstrap";
 import { ArrowRightCircle } from 'react-bootstrap-icons';
 import headerImg from "../assets/img/avatar.png";
 import React from "react";
-import CV from "../CV/CV.pdf";
 
 export const Banner = () => {
     const [loopNum, setLoopNum] = useState(0);
@@ -47,7 +46,6 @@ export const Banner = () => {
                         <h1>{"Hola, mi nombre es Edgar, soy "}<span className="wrap">{text}</span> </h1>
                         <p>¡¡Hola!! Soy Developer Full Stack, enfocado en el desarrollo de aplicaciones webs y móviles para las distintas plataformas.</p>
                         <div className="buttons">
-                            <button className="download"><a download="EdgarChura-CV-Eng&Esp" href={CV}>Descargar CV (Eng&Esp)</a></button>
                             <button onClick={()=> console.log('connect')}><a href="#Contact">¡¡Contáctenos!!<ArrowRightCircle size={25} /></a></button>
                         </div>
                     </Col>
